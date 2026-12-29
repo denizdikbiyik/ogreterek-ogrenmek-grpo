@@ -1,0 +1,6 @@
+{
+  "EXTEND_S42": true,
+  "EXTEND_S90": true,
+  "EVAL_CKPTS": true,
+  "STEPS": 500
+}
