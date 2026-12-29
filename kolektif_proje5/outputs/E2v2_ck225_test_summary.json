@@ -1,0 +1,14 @@
+{
+  "name": "E2v2_ck225_test",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "/content/drive/MyDrive/kolektif_proje5/runs/E2v2_teach_s42/checkpoint-225",
+  "n_questions": 500,
+  "n_samples": 1,
+  "temperature": 0.0,
+  "accuracy_sample0": 0.582,
+  "accuracy_all_samples": 0.582,
+  "boxed_rate": 0.922,
+  "truncated_rate": 0.08,
+  "mean_tokens": 508.316,
+  "gen_seconds": 14.43448519706726
+}

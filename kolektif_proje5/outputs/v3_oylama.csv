@@ -1,0 +1,8 @@
+,yontem,dogruluk,n,fark_puan,ci95_alt,ci95_ust,sadece_model,sadece_ref,mcnemar_p
+0,SC@8 E0_teacher,0.64,500,8.8,5.4,12.4,66,22,0.0
+1,SC@8 E1v2,0.648,500,9.6,6.0,13.0,67,19,0.0
+2,SC@8 E2v2,0.632,500,8.0,4.4,11.4,61,21,0.0
+3,Checkpoint oylaması E1v2 (250+225+200),0.608,500,5.6,2.0,9.2,57,29,0.0034
+4,Checkpoint oylaması E2v2 (250+225+200),0.612,500,6.0,2.8,9.4,52,22,0.0006
+5,"Model topluluğu MATH-500 (5 model: E1v2, E2v2, E2v2_lam025, E1v2_s90, E2v2_s90)",0.626,500,7.4,4.0,10.8,59,22,0.0
+6,"Model topluluğu MATH-5000 (5 model: E1v2, E2v2, E2v2_lam025, E1v2_s90, E2v2_s90)",0.6198,5000,7.74,6.64,8.82,582,195,0.0

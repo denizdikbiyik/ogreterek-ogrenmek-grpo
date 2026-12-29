@@ -1,0 +1,1 @@
+v5 (nihai, seed [42, 90]): E2-v5 − E1-v5 = +0.18 puan, McNemar p = 0.6599 (10000 eşleştirilmiş soru) → ANLAMLI DEĞİL (kısmi puanlı öğreterek GRPO lehine)

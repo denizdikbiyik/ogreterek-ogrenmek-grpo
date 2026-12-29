@@ -1,0 +1,14 @@
+{
+  "name": "E0_teacher_sc8",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": null,
+  "n_questions": 500,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "accuracy_sample0": 0.518,
+  "accuracy_all_samples": 0.50925,
+  "boxed_rate": 0.89575,
+  "truncated_rate": 0.102,
+  "mean_tokens": 549.80125,
+  "gen_seconds": 113.63219237327576
+}

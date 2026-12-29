@@ -1,0 +1,6 @@
+hipotez,tahmin,gerceklesen,destekleniyor,yorum
+H1,E1 > E0,"E1 0.540 vs E0 0.552, p=0.556",False,
+H2,E2 > E0 ve |E2−E1| küçük,"E2 0.546; E2−E1 = 0.6 puan [-2.4, 3.6]",False,
+H3,E2 öğrenci başarısı > E1,T=0.3: E2 0.700 vs E1 0.646,True,
+H4,E2 sinyalsiz grup oranı < E1,E2 0.109 vs E1 0.259,True,
+H5,E2 çözümleri daha uzun,E2 487 vs E1 497 token,False,

@@ -1,0 +1,4 @@
+,karsilastirma,fark_puan,ci95_alt,ci95_ust,sadece_b_dogru,sadece_a_dogru,mcnemar_p
+0,E1 − E0_teacher,-1.2,-4.6,2.2,33,39,0.556
+1,E2 − E0_teacher,-0.6,-4.0,2.8,37,40,0.8199
+2,E2 − E1,0.6,-2.4,3.6,30,27,0.7914

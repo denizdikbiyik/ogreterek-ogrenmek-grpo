@@ -1,0 +1,18 @@
+Base (eğitimsiz) MATH-5000: %54.24
+250 adım MATH-5000 — Standart GRPO: %55.74 ± 0.99 (n=2) | Öğreterek GRPO: %56.45 ± 0.10 (n=2) | Welch p = 0.4944
+500 adım MATH-5000 — Standart GRPO: %56.60 ± 0.79 (n=2) | Öğreterek GRPO: %56.29 ± 0.55 (n=2) | Welch p = 0.6988
+125 adım, E2 − E1 (seed'ler birleşik, 10000 eşleştirilmiş soru): +0.23 puan, McNemar p = 0.5286
+250 adım, E2 − E1 (seed'ler birleşik, 10000 eşleştirilmiş soru): +0.71 puan, McNemar p = 0.0789
+375 adım, E2 − E1 (seed'ler birleşik, 10000 eşleştirilmiş soru): -1.68 puan, McNemar p = 0.0001
+500 adım, E2 − E1 (seed'ler birleşik, 10000 eşleştirilmiş soru): -0.31 puan, McNemar p = 0.4603
+Sinyalsiz grup oranı (seed 42, adım 1-250): standart 0.292 vs öğreterek 0.116, p = 1.11e-35
+Sinyalsiz grup oranı (seed 90, adım 1-250): standart 0.269 vs öğreterek 0.12, p = 8.26e-27
+Sinyalsiz grup oranı (seed 42, adım 1-250): standart 0.292 vs öğreterek 0.116, p = 1.11e-35
+Sinyalsiz grup oranı (seed 42, adım 251-500): standart 0.404 vs öğreterek 0.158, p = 1.78e-50
+Sinyalsiz grup oranı (seed 90, adım 1-250): standart 0.269 vs öğreterek 0.12, p = 8.26e-27
+Sinyalsiz grup oranı (seed 90, adım 251-500): standart 0.352 vs öğreterek 0.114, p = 6.74e-54
+Öğrenci metriği (250 adım, seed 42, T=0.3, 2427 ortak soru): standart 0.6457 vs öğreterek 0.658, p = 0.1964
+Öğrenci metriği (250 adım, seed 90, T=0.3, 2382 ortak soru): standart 0.6432 vs öğreterek 0.6545, p = 0.2319
+Öğrenci metriği (500 adım, seed 42, T=0.3, 2385 ortak soru): standart 0.6633 vs öğreterek 0.6826, p = 0.0576
+Öğrenci metriği (500 adım, seed 90, T=0.3, 2429 ortak soru): standart 0.6558 vs öğreterek 0.6678, p = 0.219
+SONUÇ: 500 adımda doğruluk farkı ANLAMLI DEĞİL (standart GRPO lehine).

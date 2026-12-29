@@ -1,0 +1,5 @@
+asama,test,yontem,n_seed,degerler,ortalama,std,welch_t_p
+250 adım,test,Standart GRPO,2,58.80 / 55.20,57.0,2.55,0.7953
+250 adım,test,Öğreterek GRPO,2,56.60 / 56.20,56.4,0.28,0.7953
+250 adım,test5000,Standart GRPO,2,56.44 / 55.04,55.74,0.99,0.4944
+250 adım,test5000,Öğreterek GRPO,2,56.52 / 56.38,56.45,0.1,0.4944

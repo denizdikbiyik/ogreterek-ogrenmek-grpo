@@ -1,0 +1,14 @@
+{
+  "name": "E1v2_ck375_test5000",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "/content/drive/MyDrive/kolektif_proje5/runs/E1v2_500_standard_s42/checkpoint-375",
+  "n_questions": 5000,
+  "n_samples": 1,
+  "temperature": 0.0,
+  "accuracy_sample0": 0.5634,
+  "accuracy_all_samples": 0.5634,
+  "boxed_rate": 0.9276,
+  "truncated_rate": 0.0728,
+  "mean_tokens": 506.1154,
+  "gen_seconds": 129.2101764678955
+}

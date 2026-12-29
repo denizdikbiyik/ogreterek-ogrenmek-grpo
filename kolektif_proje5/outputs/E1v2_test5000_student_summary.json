@@ -1,0 +1,17 @@
+{
+  "student": "Qwen/Qwen2.5-0.5B-Instruct",
+  "source": "/content/drive/MyDrive/kolektif_proje5/outputs/E1v2_test5000.jsonl",
+  "n_rows": 2822,
+  "by_t": {
+    "0.3": {
+      "n_scored": 2819,
+      "n_leak_skipped": 3,
+      "student_success": 0.5902802412202909
+    },
+    "0.5": {
+      "n_scored": 2819,
+      "n_leak_skipped": 3,
+      "student_success": 0.6995388435615466
+    }
+  }
+}

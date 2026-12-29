@@ -1,0 +1,14 @@
+{
+  "name": "filter_v2_l4",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": null,
+  "n_questions": 1690,
+  "n_samples": 8,
+  "temperature": 1.0,
+  "accuracy_sample0": 0.4230769230769231,
+  "accuracy_all_samples": 0.430991124260355,
+  "boxed_rate": 0.9048816568047338,
+  "truncated_rate": 0.08616863905325443,
+  "mean_tokens": 585.5119082840237,
+  "gen_seconds": 389.8032536506653
+}

@@ -1,0 +1,6 @@
+hipotez,tahmin,gerceklesen,destekleniyor,yorum
+H1,E1v2 > E0_teacher,"E1v2 0.588 vs E0_teacher 0.552, p=0.0662",True,
+H2,"E2v2 > E0_teacher, |E2v2−E1v2| küçük","E2v2 0.566, p=0.525; E2v2−E1v2 = -2.2 puan [-6.0, 1.6]",True,
+H3,E2v2 öğrenci başarısı > E1v2,T=0.3: E2v2 0.747 vs E1v2 0.648,True,
+H4,E2v2 sinyalsiz grup oranı < E1v2,E2v2 0.116 vs E1v2 0.292,True,
+H5,E2v2 çözümleri daha uzun,E2v2 498 vs E1v2 504 token,False,

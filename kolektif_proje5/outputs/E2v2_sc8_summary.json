@@ -1,0 +1,14 @@
+{
+  "name": "E2v2_sc8",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "/content/drive/MyDrive/kolektif_proje5/runs/E2v2_teach_s42/final",
+  "n_questions": 500,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "accuracy_sample0": 0.562,
+  "accuracy_all_samples": 0.552,
+  "boxed_rate": 0.94075,
+  "truncated_rate": 0.06,
+  "mean_tokens": 498.28875,
+  "gen_seconds": 102.94743490219116
+}

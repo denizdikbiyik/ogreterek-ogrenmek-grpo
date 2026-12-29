@@ -1,0 +1,6 @@
+hipotez,tahmin,gerceklesen,destekleniyor,yorum
+H1,E1v2 > E0_teacher,"MATH-5000: +2.20 puan [1.08, 3.32], p=0.0001",True,
+H2,E2v2 > E0_teacher; E2v2−E1v2 küçük,"MATH-5000: +2.28 puan [1.12, 3.44], p=0.0001 | E2v2−E1v2: +0.08 puan [-1.02, 1.2], p=0.915",True,
+H3,E2v2 öğrenci başarısı > E1v2,T=0.3: E2v2 0.722 vs E1v2 0.707 (MATH-5000),True,
+H4,Öğreterek eğitimlerde sinyalsiz grup oranı düşük,E1v2=0.292; E2v2=0.116; E2v2_lam025=0.114; E1v2_s90=0.269; E2v2_s90=0.12,True,
+H5,E2v2 çözümleri daha uzun,498 vs 504 token (MATH-500),False,

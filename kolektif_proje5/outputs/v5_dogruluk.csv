@@ -1,0 +1,5 @@
+,yontem,test,n_seed,degerler,ortalama,std,welch_t_p
+0,Standart GRPO (v5 verisi),test,2,57.20 / 55.00,56.1,1.56,0.5599
+1,Standart GRPO (v5 verisi),test5000,2,55.96 / 55.08,55.52,0.62,0.7713
+2,Kısmi puanlı öğreterek GRPO (v5),test,2,54.80 / 55.60,55.2,0.57,0.5599
+3,Kısmi puanlı öğreterek GRPO (v5),test5000,2,55.40 / 56.00,55.7,0.42,0.7713

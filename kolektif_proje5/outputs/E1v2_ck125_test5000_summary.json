@@ -1,0 +1,14 @@
+{
+  "name": "E1v2_ck125_test5000",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "/content/drive/MyDrive/kolektif_proje5/runs/E1v2_standard_s42/checkpoint-125",
+  "n_questions": 5000,
+  "n_samples": 1,
+  "temperature": 0.0,
+  "accuracy_sample0": 0.5472,
+  "accuracy_all_samples": 0.5472,
+  "boxed_rate": 0.9028,
+  "truncated_rate": 0.098,
+  "mean_tokens": 523.559,
+  "gen_seconds": 133.3645339012146
+}

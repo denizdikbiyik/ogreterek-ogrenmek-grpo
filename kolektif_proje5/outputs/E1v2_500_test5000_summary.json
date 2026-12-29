@@ -1,0 +1,14 @@
+{
+  "name": "E1v2_500_test5000",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "/content/drive/MyDrive/kolektif_proje5/runs/E1v2_500_standard_s42/final",
+  "n_questions": 5000,
+  "n_samples": 1,
+  "temperature": 0.0,
+  "accuracy_sample0": 0.5604,
+  "accuracy_all_samples": 0.5604,
+  "boxed_rate": 0.9452,
+  "truncated_rate": 0.0546,
+  "mean_tokens": 492.563,
+  "gen_seconds": 131.09380650520325
+}

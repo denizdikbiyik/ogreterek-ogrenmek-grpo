@@ -1,0 +1,3 @@
+asama,test,n,sadece_E2_dogru,sadece_E1_dogru,net_fark_puan,mcnemar_p
+250 adım,test,1000,90,96,-0.6,0.714
+250 adım,test5000,10000,829,758,0.71,0.0789

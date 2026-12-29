@@ -1,0 +1,14 @@
+{
+  "name": "E2v5_s90",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "/content/drive/MyDrive/kolektif_proje5/runs/E2v5_teach_pc_s90/final",
+  "n_questions": 500,
+  "n_samples": 1,
+  "temperature": 0.0,
+  "accuracy_sample0": 0.556,
+  "accuracy_all_samples": 0.556,
+  "boxed_rate": 0.974,
+  "truncated_rate": 0.026,
+  "mean_tokens": 450.264,
+  "gen_seconds": 12.641813278198242
+}

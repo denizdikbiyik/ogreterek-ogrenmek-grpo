@@ -1,0 +1,14 @@
+{
+  "name": "E0_teacher",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": null,
+  "n_questions": 500,
+  "n_samples": 1,
+  "temperature": 0.0,
+  "accuracy_sample0": 0.552,
+  "accuracy_all_samples": 0.552,
+  "boxed_rate": 0.902,
+  "truncated_rate": 0.098,
+  "mean_tokens": 542.322,
+  "gen_seconds": 15.464193105697632
+}

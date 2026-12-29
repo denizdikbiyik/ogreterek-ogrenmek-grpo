@@ -1,0 +1,1 @@
+v5 (ara, seed [42]): E2-v5 − E1-v5 = -0.56 puan, McNemar p = 0.3222 (5000 eşleştirilmiş soru) → ANLAMLI DEĞİL (standart GRPO lehine)
